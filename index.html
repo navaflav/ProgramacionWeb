@@ -1,0 +1,45 @@
+<doctype html>
+<html lang="es">        
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1"/>
+    <title>Taller Login con JSON</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <main class="container">
+        <section id="login-card" class="card">
+            <h1>Iniciar Sesión</h1>
+
+            <form id="login-form" novalidate>
+                <label for="username">Usuario o Email:</label>
+                <input id="username" name="username" type="text" autocomplete="username" required /> 
+                <br>
+                
+                <label for="password">Contraseña</label> 
+                <input id="password" name="password" type="password" autocomplete="current-password" required />
+
+                <div class="row">
+                    <label class="checkbox">
+                        <input id="remember" type="checkbox" />
+                        Recuérdame
+                    </label>
+                    <button id="login-btn" type="submit">Ingresar</button>
+                </div>
+
+                <p id="message" class="message" role="status" aria-live="polite"></p>
+            </form>
+        </section>
+
+        <section id="dashboard" class="card hidden">
+            <h2>Bienvenido, <span id="user-name"></span>  👋 </h2>
+            <p><strong>Rol:</strong> <span id="user-role"></span></p>
+            <button id="logout-btn" Class="secondary">Cerrar sesión</button>
+        </section>
+    </main>
+    
+    <script src="app.js"></script>
+</body>
+</html>
+            
+      
